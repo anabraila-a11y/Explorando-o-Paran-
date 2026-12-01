@@ -6,7 +6,7 @@
 /* CURIOSIDADES */
 
 const curiosidades = [
-    "O Paraná é o único estado brasileiro que abriga dois Patrimônios Naturais da Humanidade reconhecidos pela UNESCO! São eles o Parque Nacional do Iguaçu, onde estão as famosas Cataratas do Iguaçu, e as Reservas da Mata Atlântica da Costa do Descobrimento? Na verdade, o segundo conjunto é formado pelas Reservas da Mata Atlântica do Sudeste, que abrangem áreas do litoral paranaense e de São Paulo. Uma riqueza natural que torna o estado ainda mais especial!",
+    "O Paraná abriga importantes áreas reconhecidas como Patrimônio Natural da Humanidade pela UNESCO, incluindo o Parque Nacional do Iguaçu e áreas das Reservas da Mata Atlântica do Sudeste, que abrangem partes do litoral paranaense.",
     "O Paraná abriga a maior usina hidrelétrica em operação do mundo em geração acumulada de energia: a Usina de Itaipu, localizada em Foz do Iguaçu, na fronteira com o Paraguai.",
     "O Paraná abriga a maior reserva de araucárias do Brasil, uma árvore que se tornou um dos símbolos mais marcantes da paisagem e da identidade cultural do estado.",
     "O Paraná possui um dos maiores portos do Brasil, o Porto de Paranaguá, que desempenha um papel fundamental no comércio e na exportação de produtos brasileiros",
@@ -179,7 +179,8 @@ document.querySelectorAll(".category-detail").forEach(categoria => {
     }
 
     let indiceAtual = 0;
-
+let temporizadorAtualizacao;
+   
     /* CRIAR BOLINHAS AUTOMATICAMENTE */
 
     pontosContainer.innerHTML = "";
